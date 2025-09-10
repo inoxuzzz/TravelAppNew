@@ -33,6 +33,7 @@ jobs:
         run: |
           rm -rf $TMPDIR/metro-cache
           rm -rf $TMPDIR/haste-map-*
+          rm -rf ios/build
           cd ios && xcodebuild clean && cd ..
 
       - name: Build and archive iOS
